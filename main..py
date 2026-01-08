@@ -39,7 +39,8 @@ def retrieve_docs(query):
     # Prepare request payload
     payload = {
         "query": query,
-        "top_k": 5
+        "top_k": 5,
+        "index_name": "bootcamp-embeddings-index1"
     }
     
     try:
@@ -123,7 +124,7 @@ rag_chain = (
 )
 
 # Define the query to ask
-query = "Who is muruga?"
+query = "Summarize kidnapping of Sita?"
 # Invoke the RAG chain with the query
 response = rag_chain.invoke(query)
 # Print a header for the response
