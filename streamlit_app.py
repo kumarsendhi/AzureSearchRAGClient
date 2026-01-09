@@ -37,6 +37,7 @@ with st.sidebar:
         "http://localhost:8000/api/v1/search",
         "http://localhost:8001/api/v1/search",
         "http://localhost:8002/api/v1/search",
+        "http://seyonazuresearchv2.southcentralus.azurecontainer.io/api/v1/search",
         "Custom"
     ]
     
@@ -60,6 +61,8 @@ with st.sidebar:
     index_options = [
         "bootcamp-embeddings-index1",
         "bootcamp-embeddings-index",
+        "incident-embeddings-index1"
+        
     ]
     
     index_selection = st.selectbox(
